@@ -9,17 +9,34 @@ Hey, I'm Lean. I'm 20, I study Business and Entrepreneurship at CODE University 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-numbers-dark.svg">
-  <img alt="The proof, in numbers" src="assets/title-numbers-light.svg" width="100%">
+  <img alt="Live from my AI company" src="assets/title-numbers-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-  <img alt="21 AI agents on the team, 2,230 tasks closed, 4,163 agent runs in 14 days, 1 human" src="assets/numbers-light.svg" width="100%">
+  <img alt="Tokens since the start, agent runs, 21 AI agents and 1 human" src="assets/numbers-light.svg" width="100%">
 </picture>
 
-<sub>Read from Paperclip, where my agents work, on 30 November 2026.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tokens-dark.svg">
+  <img alt="AI tokens per day by model, and agent runs per day" src="assets/tokens-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/potter-dark.svg">
+  <img alt="How many words Claude has written for me, measured in Harry Potter series" src="assets/potter-light.svg" width="100%">
+</picture>
+
+<sub>Counted on my PC from the Claude Code session logs (every model call, each reply once) and the Paperclip run logs, where my agents work. A script redraws these charts. Words = tokens Claude wrote (thinking included) × 0.75, the usual rule of thumb for English, so it's a rough number. All seven Harry Potter books together have 1,084,170 words (UK editions, <a href="https://wordcounter.io/blog/how-many-words-are-in-harry-potter">wordcounter.io</a>).</sub>
 
 The one human is me. Nothing goes public before I say yes, which makes me the slowest part of the whole company.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Penguloni/Penguloni/output/pinguin-dark.svg">
+  <img alt="Penguloni, a pixel penguin, eats my GitHub contribution graph square by square" src="https://raw.githubusercontent.com/Penguloni/Penguloni/output/pinguin-light.svg" width="100%">
+</picture>
+
+<sub>Penguloni eats my contribution graph. A GitHub Action draws him again twice a day.</sub>
 
 <br>
 
@@ -29,17 +46,17 @@ The one human is me. Nothing goes public before I say yes, which makes me the sl
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/build-company-dark.svg">
-  <img alt="My AI company: 21 agents and one human, run with Paperclip and Claude Code" src="assets/build-company-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gallery-firma-dark.svg">
+  <img alt="My AI company: 21 AI agents do the work, I say yes or no. Run with Paperclip and Claude Code" src="assets/gallery-firma-light.svg" width="100%">
 </picture>
 
 A supervisor hands out the work, the others write, design, cut videos and do research, and three of them review every piece before it reaches me. When something goes wrong, the fix gets written down once and from then on all 21 of them follow it.
 
 <p align="center">
-  <a href="https://github.com/Penguloni/navia-bigberlinhack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-navia-dark.svg"><img alt="Navia: a voice companion for seniors who live alone, built at BIG BERLIN HACK" src="assets/gallery-navia-light.svg" width="49%"></picture></a>
-  <a href="https://www.roblox.com/games/135167641979515"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-paket-dark.svg"><img alt="Paket Chaos: a delivery tycoon, live on Roblox" src="assets/gallery-paket-light.svg" width="49%"></picture></a>
-  <a href="https://www.tiktok.com/@leanbuildsai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-channels-dark.svg"><img alt="Lean Builds AI: reels on Instagram and TikTok, made from HTML with HyperFrames" src="assets/gallery-channels-light.svg" width="49%"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-repwing-dark.svg"><img alt="Repwing: an AI assistant for SaaS sales reps, a private uni project" src="assets/gallery-repwing-light.svg" width="49%"></picture>
+  <a href="https://github.com/Penguloni/navia-bigberlinhack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-navia-dark.svg"><img alt="Navia: a voice companion for seniors that calls the family in an emergency, built at BIG BERLIN HACK" src="assets/gallery-navia-light.svg" width="49%"></picture></a>
+  <a href="https://www.roblox.com/games/135167641979515"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-paket-dark.svg"><img alt="Paket Chaos: a delivery tycoon on Roblox, deliver parcels and grow your depot" src="assets/gallery-paket-light.svg" width="49%"></picture></a>
+  <a href="https://www.tiktok.com/@leanbuildsai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-channels-dark.svg"><img alt="Lean Builds AI: reels on Instagram and TikTok that show how my builds work" src="assets/gallery-channels-light.svg" width="49%"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-repwing-dark.svg"><img alt="Repwing: tells SaaS sales reps who to follow up, a private uni project" src="assets/gallery-repwing-light.svg" width="49%"></picture>
 </p>
 
 **Navia** is a voice companion for seniors who live alone. We built it in one weekend at BIG BERLIN HACK, and in our test its small model caught 35 of 36 emergencies right on the device, no internet needed.

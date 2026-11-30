@@ -1,0 +1,39 @@
+# Penguloni eats the contribution graph. Redraws pinguin-light.svg and pinguin-dark.svg
+# twice a day and puts them on the branch "output", which the README shows.
+name: Pinguin frisst den Beitragsgraphen
+
+on:
+  schedule:
+    - cron: "17 5,17 * * *"   # 06:17 and 18:17 Berlin winter time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pinguin
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the penguin
+        run: python3 tools/pinguin-graph.py --user "${{ github.repository_owner }}" --out dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push to branch output
+        working-directory: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pinguin-light.svg pinguin-dark.svg
+          git commit -q -m "Pinguin neu gezeichnet"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" output
