@@ -3,42 +3,52 @@
   <img alt="Lean Zuschlag. I build things with AI and show you how." src="assets/header-light.svg" width="100%">
 </picture>
 
-Hey, I'm Lean. I'm 20, I study Business and Entrepreneurship at CODE University in Berlin, and I build pretty much everything with Claude, MCP and agents. A lot of it starts late at night with "wait, could this actually work?" and some of it really ships. On Instagram and TikTok I show how these builds work, including the parts that break.
+Hey, I'm Lean. I'm 20, I study Business and Entrepreneurship at CODE University in Berlin, and I build almost everything with Claude, MCP and agents. On Instagram and TikTok I show how these builds work, including the parts that break.
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-building-dark.svg">
-  <img alt="What I'm building" src="assets/title-building-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-numbers-dark.svg">
+  <img alt="The proof, in numbers" src="assets/title-numbers-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
+  <img alt="21 AI agents on the team, 2,230 tasks closed, 4,163 agent runs in 14 days, 1 human" src="assets/numbers-light.svg" width="100%">
+</picture>
+
+<sub>Read from Paperclip, where my agents work, on 30 November 2026.</sub>
+
+The one human is me. Nothing goes public before I say yes, which makes me the slowest part of the whole company.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-built-dark.svg">
+  <img alt="What I've built" src="assets/title-built-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/build-company-dark.svg">
-  <img alt="My AI company: 16 agents and one human, run with Paperclip and Claude Code" src="assets/build-company-light.svg" width="100%">
+  <img alt="My AI company: 21 agents and one human, run with Paperclip and Claude Code" src="assets/build-company-light.svg" width="100%">
 </picture>
 
-A company of 16 agents, and not a single one of them is a human. A supervisor hands out the work, the others write, design, make videos and do research, and one of them checks everything before it ever reaches me. I talk to the whole thing through a cockpit with voice input. Honestly, it doesn't all run smoothly yet. Some texts still sound way too much like AI, and that's what I'm fixing right now.
+A supervisor hands out the work, the others write, design, cut videos and do research, and three of them review every piece before it reaches me. When something goes wrong, the fix gets written down once and from then on all 21 of them follow it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/build-roblox-dark.svg">
-  <img alt="Roblox games: one live, two in the works" src="assets/build-roblox-light.svg" width="100%">
-</picture>
+<p align="center">
+  <a href="https://github.com/Penguloni/navia-bigberlinhack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-navia-dark.svg"><img alt="Navia: a voice companion for seniors who live alone, built at BIG BERLIN HACK" src="assets/gallery-navia-light.svg" width="49%"></picture></a>
+  <a href="https://www.roblox.com/games/135167641979515"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-paket-dark.svg"><img alt="Paket Chaos: a delivery tycoon, live on Roblox" src="assets/gallery-paket-light.svg" width="49%"></picture></a>
+  <a href="https://www.tiktok.com/@leanbuildsai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-channels-dark.svg"><img alt="Lean Builds AI: reels on Instagram and TikTok, made from HTML with HyperFrames" src="assets/gallery-channels-light.svg" width="49%"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery-repwing-dark.svg"><img alt="Repwing: an AI assistant for SaaS sales reps, a private uni project" src="assets/gallery-repwing-light.svg" width="49%"></picture>
+</p>
 
-I make Roblox games where Claude writes most of the Luau code and I decide what's actually fun. **Paket Chaos**, a delivery tycoon, is live. **Catch a Meteor** and **Iron Doctrine**, a strategy game, are still private while I keep building. What I keep learning is that a game that works is still pretty far from a game people want to come back to tomorrow.
+**Navia** is a voice companion for seniors who live alone. We built it in one weekend at BIG BERLIN HACK, and in our test its small model caught 35 of 36 emergencies right on the device, no internet needed.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/build-motion-dark.svg">
-  <img alt="Motion graphics with HyperFrames: HTML in, video out" src="assets/build-motion-light.svg" width="100%">
-</picture>
+**Paket Chaos** is a delivery tycoon on Roblox. Claude wrote most of the Luau, I decided what's fun. Two more games, Catch a Meteor and Iron Doctrine, are still private.
 
-My motion graphics for Lean Builds AI start as HTML scenes and get rendered into video with HyperFrames. Claude writes the scenes, I give the direction and say when something looks off, which happens more often than you'd think. This page works the same way, every animation here is an SVG that came out of a script.
+**Lean Builds AI** is where my reels live. Each motion graphic starts as an HTML scene and gets rendered to video with HyperFrames, and every animation on this page came out of a script the same way.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/build-repwing-dark.svg">
-  <img alt="Repwing: an AI assistant for SaaS sales reps, a uni project" src="assets/build-repwing-light.svg" width="100%">
-</picture>
-
-At uni I'm building Repwing with my team. It's an AI assistant for people who sell SaaS, and it's still early, so there isn't much to show here yet.
+**Repwing** is an AI assistant for people who sell SaaS, built with my uni team. It's private for now, so there's no link.
 
 <br>
 
@@ -71,7 +81,7 @@ Builds, tool tests and the stuff that went wrong go on Instagram and TikTok as L
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img alt="16 agents and one human" src="assets/footer-light.svg" width="100%">
+  <img alt="21 agents and one human" src="assets/footer-light.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Everything on this page was made with Claude, the animations included. If you're building something with agents too, I'd love to see it.</sub></p>
