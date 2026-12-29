@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T04:35+01:00",
+ "updated": "2026-12-29T16:43+01:00",
  "source": "Claude Code session logs and Paperclip run logs on Lean's PC",
- "replies": 129879,
+ "replies": 98236,
  "days": [
   {
    "day": "2026-06-29",
@@ -376,109 +376,104 @@
    "day": "2026-11-19",
    "tokens": {
     "opus": 487002104,
-    "sonnet": 343352223
+    "sonnet": 336394769
    },
-   "written": 1726745,
+   "written": 1672921,
    "runs": 435
   },
   {
    "day": "2026-11-20",
    "tokens": {
-    "opus": 988680341,
-    "haiku": 27070334,
-    "sonnet": 249815282
+    "opus": 475073060,
+    "haiku": 377346,
+    "sonnet": 36714633
    },
-   "written": 7189861,
+   "written": 1056513,
    "runs": 542
   },
   {
    "day": "2026-11-21",
    "tokens": {
-    "opus": 961360247,
-    "sonnet": 71992571,
-    "haiku": 21528386
+    "opus": 759159924,
+    "sonnet": 8222931,
+    "haiku": 39609
    },
-   "written": 3960003,
+   "written": 1370628,
    "runs": 181
   },
   {
    "day": "2026-11-22",
    "tokens": {
-    "opus": 1067612187,
-    "sonnet": 137621436,
-    "haiku": 40267142
+    "opus": 384454830
    },
-   "written": 7597998,
+   "written": 650434,
    "runs": 511
   },
   {
    "day": "2026-11-23",
    "tokens": {
-    "opus": 567824746,
-    "sonnet": 121686933,
-    "haiku": 29645848
+    "opus": 477793736,
+    "sonnet": 40631968
    },
-   "written": 2623244,
+   "written": 1054449,
    "runs": 238
   },
   {
    "day": "2026-11-24",
    "tokens": {
-    "opus": 491395093,
-    "sonnet": 58391443,
-    "haiku": 22514194
+    "opus": 390362563,
+    "sonnet": 31314222,
+    "haiku": 91213
    },
-   "written": 2639934,
+   "written": 1416498,
    "runs": 186
   },
   {
    "day": "2026-11-25",
    "tokens": {
-    "opus": 1467533352,
-    "sonnet": 50842744,
-    "haiku": 14545637
+    "opus": 802288966,
+    "sonnet": 15419322,
+    "haiku": 535240
    },
-   "written": 7050248,
+   "written": 1859932,
    "runs": 383
   },
   {
    "day": "2026-11-26",
    "tokens": {
-    "opus": 357405157,
-    "haiku": 10009565,
-    "sonnet": 20162797
+    "opus": 134402403,
+    "haiku": 228963
    },
-   "written": 2256529,
+   "written": 374063,
    "runs": 179
   },
   {
    "day": "2026-11-27",
    "tokens": {
-    "opus": 799016130,
-    "sonnet": 91586629,
-    "haiku": 16290437
+    "opus": 183552161,
+    "sonnet": 5001254,
+    "haiku": 284915
    },
-   "written": 5050680,
+   "written": 588960,
    "runs": 435
   },
   {
    "day": "2026-11-28",
    "tokens": {
-    "opus": 314341897,
-    "sonnet": 21234976,
-    "haiku": 2513462
+    "opus": 126307798,
+    "sonnet": 466243
    },
-   "written": 1632931,
+   "written": 333987,
    "runs": 164
   },
   {
    "day": "2026-11-29",
    "tokens": {
-    "opus": 160138338,
-    "sonnet": 10988906,
-    "haiku": 10573417
+    "opus": 145448266,
+    "sonnet": 5527412,
+    "haiku": 9236473
    },
-   "written": 932240,
+   "written": 772155,
    "runs": 122
   },
   {
@@ -685,11 +680,12 @@
   {
    "day": "2026-12-20",
    "tokens": {
-    "sonnet": 1636533,
-    "opus": 21026809
+    "opus": 200051005,
+    "sonnet": 141767565,
+    "haiku": 6838338
    },
-   "written": 103754,
-   "runs": 3
+   "written": 2332922,
+   "runs": 123
   }
  ]
 }
