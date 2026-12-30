@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T16:43+01:00",
+ "updated": "2026-12-30T04:35+01:00",
  "source": "Claude Code session logs and Paperclip run logs on Lean's PC",
- "replies": 98236,
+ "replies": 101272,
  "days": [
   {
    "day": "2026-06-29",
@@ -469,21 +469,21 @@
   {
    "day": "2026-11-29",
    "tokens": {
-    "opus": 145448266,
-    "sonnet": 5527412,
-    "haiku": 9236473
+    "opus": 81947853,
+    "sonnet": 778928,
+    "haiku": 571818
    },
-   "written": 772155,
+   "written": 181385,
    "runs": 122
   },
   {
    "day": "2026-11-30",
    "tokens": {
-    "opus": 678446571,
+    "opus": 678298777,
     "haiku": 33038254,
-    "sonnet": 76630155
+    "sonnet": 76500125
    },
-   "written": 5595230,
+   "written": 5594299,
    "runs": 396
   },
   {
@@ -686,6 +686,25 @@
    },
    "written": 2332922,
    "runs": 123
+  },
+  {
+   "day": "2026-12-29",
+   "tokens": {
+    "sonnet": 162654712,
+    "opus": 214719292,
+    "haiku": 5332692
+   },
+   "written": 3656239,
+   "runs": 112
+  },
+  {
+   "day": "2026-12-30",
+   "tokens": {
+    "sonnet": 8402787,
+    "opus": 68143862
+   },
+   "written": 454223,
+   "runs": 43
   }
  ]
 }
