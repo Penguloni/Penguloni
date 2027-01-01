@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T04:35+01:00",
+ "updated": "2027-01-01T04:33+01:00",
  "source": "Claude Code session logs and Paperclip run logs on Lean's PC",
- "replies": 101272,
+ "replies": 96334,
  "days": [
   {
    "day": "2026-06-29",
@@ -433,67 +433,62 @@
    "tokens": {
     "opus": 802288966,
     "sonnet": 15419322,
-    "haiku": 535240
+    "haiku": 236551
    },
-   "written": 1859932,
+   "written": 1855428,
    "runs": 383
   },
   {
    "day": "2026-11-26",
    "tokens": {
     "opus": 134402403,
-    "haiku": 228963
+    "haiku": 57261
    },
-   "written": 374063,
+   "written": 372259,
    "runs": 179
   },
   {
    "day": "2026-11-27",
    "tokens": {
-    "opus": 183552161,
-    "sonnet": 5001254,
-    "haiku": 284915
+    "opus": 141556745
    },
-   "written": 588960,
+   "written": 336440,
    "runs": 435
   },
   {
    "day": "2026-11-28",
    "tokens": {
-    "opus": 126307798,
-    "sonnet": 466243
+    "opus": 109490663
    },
-   "written": 333987,
+   "written": 221810,
    "runs": 164
   },
   {
    "day": "2026-11-29",
    "tokens": {
-    "opus": 81947853,
-    "sonnet": 778928,
-    "haiku": 571818
+    "opus": 80568389
    },
-   "written": 181385,
+   "written": 152964,
    "runs": 122
   },
   {
    "day": "2026-11-30",
    "tokens": {
-    "opus": 678298777,
-    "haiku": 33038254,
-    "sonnet": 76500125
+    "opus": 273775761,
+    "sonnet": 1408621,
+    "haiku": 1179961
    },
-   "written": 5594299,
+   "written": 1576870,
    "runs": 396
   },
   {
    "day": "2026-12-01",
    "tokens": {
-    "opus": 735086023,
-    "sonnet": 117010586,
-    "haiku": 21887808
+    "opus": 637125762,
+    "haiku": 9114362,
+    "sonnet": 77360464
    },
-   "written": 4830004,
+   "written": 3663517,
    "runs": 333
   },
   {
@@ -700,11 +695,27 @@
   {
    "day": "2026-12-30",
    "tokens": {
-    "sonnet": 8402787,
+    "sonnet": 13588590,
     "opus": 68143862
    },
-   "written": 454223,
-   "runs": 43
+   "written": 469185,
+   "runs": 81
+  },
+  {
+   "day": "2026-12-31",
+   "tokens": {
+    "opus": 97794745,
+    "sonnet": 57157946,
+    "haiku": 111858
+   },
+   "written": 1129560,
+   "runs": 106
+  },
+  {
+   "day": "2027-01-01",
+   "tokens": {},
+   "written": 0,
+   "runs": 12
   }
  ]
 }
